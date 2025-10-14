@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Publications | Binwei Yao</title>
+    <title>Selected Publications | Binwei Yao</title>
     <link>https://bigbinnie.github.io/publication/</link>
       <atom:link href="https://bigbinnie.github.io/publication/index.xml" rel="self" type="application/rss+xml" />
-    <description>Publications</description>
+    <description>Selected Publications</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 29 Sep 2025 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://bigbinnie.github.io/media/icon_hu14714844422874491346.png</url>
-      <title>Publications</title>
+      <title>Selected Publications</title>
       <link>https://bigbinnie.github.io/publication/</link>
     </image>
     
