@@ -1,4 +1,4 @@
-**I develop methods to evaluate, align, and adapt AI agents to diverse human preferences across languages, cultures, and evolving contexts.** My work focuses on serving users with diverse linguistic and cultural backgrounds and enabling flexible adaptation across multi-turn interactions. My research focuses on three complementary directions:
+**I develop methods to evaluate, align, and adapt AI agents to diverse human preferences across languages, cultures, and evolving contexts.** My work focuses on serving users with diverse linguistic and cultural backgrounds and enabling flexible adaptation across multi-turn interactions. My research has three complementary directions:
 
 <ul class="research-directions">
   <li class="research-direction">
