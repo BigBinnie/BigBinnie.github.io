@@ -1,4 +1,4 @@
-**I develop methods to evaluate, align, and adapt AI agents to diverse human preferences across languages and cultures.** I focus on the challenge of serving users with diverse preferences, languages, and interaction patterns in real-world applications. My research connects model evaluation, preference optimization, and human–AI interaction across three directions:
+**I develop methods to evaluate, align, and adapt AI agents to diverse human preferences across languages and cultures.** I focus on the challenge of serving users with diverse preferences, languages, and interaction patterns in real-world applications. My research focuses on three complementary directions:
 
 <ul class="research-directions">
   <li class="research-direction">
