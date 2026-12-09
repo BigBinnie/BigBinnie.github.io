@@ -22,7 +22,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header shell">
     {% include social-icons.html %}
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" hidden>Menu <span aria-hidden="true">▾</span></button>
+    <button class="nav-toggle" type="button" aria-label="Navigation" aria-expanded="false" aria-controls="primary-navigation" hidden><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16" /></svg></button>
     <nav id="primary-navigation" aria-label="Primary navigation">
       {% for item in site.data.navigation.main %}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | downcase }}</a>{% endfor %}
     </nav>
