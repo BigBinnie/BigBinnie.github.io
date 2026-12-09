@@ -5,6 +5,31 @@
   const home = document.querySelector('main.home');
   let pendingFrame = false;
 
+  const navToggle = header?.querySelector('.nav-toggle');
+  if (navToggle) {
+    const mobileNav = window.matchMedia('(max-width: 600px)');
+    const setNavOpen = open => {
+      navToggle.setAttribute('aria-expanded', String(open));
+      header.classList.toggle('nav-open', open);
+    };
+    header.classList.add('nav-ready');
+    navToggle.hidden = false;
+    navToggle.addEventListener('click', () => setNavOpen(navToggle.getAttribute('aria-expanded') !== 'true'));
+    header.querySelector('nav').addEventListener('click', event => {
+      if (event.target.closest('a')) setNavOpen(false);
+    });
+    document.addEventListener('click', event => {
+      if (!header.contains(event.target)) setNavOpen(false);
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && navToggle.getAttribute('aria-expanded') === 'true') {
+        setNavOpen(false);
+        navToggle.focus();
+      }
+    });
+    mobileNav.addEventListener('change', () => setNavOpen(false));
+  }
+
   // All content stays readable without JavaScript; filters are enabled on setup.
   document.querySelectorAll('.publications').forEach(publications => {
     const legend = publications.previousElementSibling?.previousElementSibling;
