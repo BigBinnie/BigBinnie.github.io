@@ -30,9 +30,9 @@ main { padding-top: 46px; min-height: 65vh; }
 .home > section + section, .home > .background-columns, .home > .background-columns + section { margin-top: 52px; }
 .intro h1 { font-size: 28.16px; font-weight: 350; letter-spacing: -.035em; margin-bottom: 24px; }
 .intro h1 strong { font-weight: 650; }
-.biography { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 30px; align-items: start; }
+.biography { display: grid; grid-template-columns: 176px minmax(0, 1fr); gap: 30px; align-items: start; }
 .biography-text { min-width: 0; }
-.portrait { display: block; margin: 5px 0 0; width: 220px; height: 220px; object-fit: cover; border-radius: 6px; }
+.portrait { display: block; margin: 5px 0 0; width: 176px; height: 176px; object-fit: cover; border-radius: 6px; }
 .biography p:last-child { margin-bottom: 0; }
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
 .section-heading h2 { margin: 0; }
@@ -79,7 +79,7 @@ th, td { border-bottom: 1px solid var(--line); padding: 8px; text-align: left; }
   main { padding-top: 32px; }
   .intro h1 { font-size: 24.32px; }
   .biography { grid-template-columns: 1fr; gap: 22px; }
-  .portrait { width: 200px; height: 200px; margin: 0; }
+  .portrait { width: 160px; height: 160px; margin: 0; }
 
   .timeline > div { grid-template-columns: 110px minmax(0,1fr); gap: 14px; }
   .section-heading { flex-wrap: wrap; gap: 8px; }
@@ -223,7 +223,7 @@ th, td { border-bottom: 1px solid var(--line); padding: 8px; text-align: left; }
 /* Subtle motion for the introduction, with a static reduced-motion mode. */
 .portrait-frame {
   position: relative;
-  width: 220px;
+  width: 176px;
   margin-top: 5px;
   isolation: isolate;
   transition: transform 220ms ease;
@@ -234,7 +234,7 @@ th, td { border-bottom: 1px solid var(--line); padding: 8px; text-align: left; }
   .portrait-frame:hover { transform: translateY(-3px); }
 }
 @media (max-width: 600px) {
-  .portrait-frame { width: 200px; margin-top: 0; margin-bottom: 6px; }
+  .portrait-frame { width: 160px; margin-top: 0; margin-bottom: 6px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .portrait-frame, .biography-text a, .research-statement { transition: none; }
