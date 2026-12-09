@@ -16,7 +16,12 @@
     ],
     "equal_contribution": false,
     "title_url": "https://arxiv.org/abs/2510.25110",
-    "selected": false
+    "selected": false,
+    "keywords": [
+      "AI Agents",
+      "Agent Evaluation",
+      "Multi-Agent Simulation"
+    ]
   },
   {
     "id": "multilingual-alignment-paradox",
@@ -30,7 +35,12 @@
     "links": [],
     "equal_contribution": true,
     "title_url": "/publication/multilingual-alignment-paradox/",
-    "selected": true
+    "selected": true,
+    "keywords": [
+      "Multilingual LLMs",
+      "LLM Alignment",
+      "Language Robustness"
+    ]
   },
   {
     "id": "visionvaluebench",
@@ -57,7 +67,12 @@
     ],
     "equal_contribution": true,
     "title_url": "https://arxiv.org/abs/2611.05578",
-    "selected": true
+    "selected": true,
+    "keywords": [
+      "Image Generation",
+      "Multimodal Evaluation",
+      "Responsible AI"
+    ]
   },
   {
     "id": "one-model-many-modes",
@@ -76,7 +91,12 @@
     ],
     "equal_contribution": true,
     "title_url": "https://arxiv.org/abs/2611.34760",
-    "selected": true
+    "selected": true,
+    "keywords": [
+      "Inference-Time Optimization",
+      "Prompt Optimization",
+      "Generative Diversity"
+    ]
   },
   {
     "id": "sita",
@@ -95,7 +115,12 @@
     ],
     "equal_contribution": false,
     "title_url": "https://arxiv.org/abs/2601.09050",
-    "selected": false
+    "selected": false,
+    "keywords": [
+      "Multilingual Speech",
+      "Representation Learning",
+      "Low-Resource Adaptation"
+    ]
   },
   {
     "title": "Peacemaker or Troublemaker: How Sycophancy Shapes Multi-Agent Debate",
@@ -119,7 +144,12 @@
     "status": "Under review",
     "category": "agents",
     "title_url": "https://arxiv.org/abs/2509.23055",
-    "selected": true
+    "selected": true,
+    "keywords": [
+      "Multi-Agent Systems",
+      "Agent Reliability",
+      "LLM Evaluation"
+    ]
   },
   {
     "title": "No Preference Left Behind: Group Distributional Preference Optimization",
@@ -143,7 +173,12 @@
     "status": "Published",
     "category": "alignment",
     "title_url": "https://arxiv.org/abs/2412.20299",
-    "selected": true
+    "selected": true,
+    "keywords": [
+      "LLM Alignment",
+      "Preference Optimization",
+      "Diverse User Preferences"
+    ]
   },
   {
     "title": "Towards Reliable and Empathetic Depression-Diagnosis-Oriented Chats",
@@ -163,7 +198,12 @@
     "status": "Published",
     "category": "dialogue",
     "title_url": "https://arxiv.org/abs/2404.05012",
-    "selected": false
+    "selected": false,
+    "keywords": [
+      "Conversational AI",
+      "Task-Oriented Dialogue",
+      "Empathetic AI"
+    ]
   },
   {
     "id": "intercultural-empathy",
@@ -182,7 +222,12 @@
     ],
     "equal_contribution": false,
     "title_url": "https://arxiv.org/abs/2504.13887",
-    "selected": false
+    "selected": false,
+    "keywords": [
+      "Human–AI Interaction",
+      "User Studies",
+      "Responsible AI"
+    ]
   },
   {
     "title": "Benchmarking Machine Translation with Cultural Awareness",
@@ -206,7 +251,12 @@
     "status": "Published",
     "category": "culture",
     "title_url": "https://arxiv.org/abs/2305.14328",
-    "selected": true
+    "selected": true,
+    "keywords": [
+      "Machine Translation",
+      "Multilingual Evaluation",
+      "Cultural Adaptation"
+    ]
   },
   {
     "title": "D4: a Chinese Dialogue Dataset for Depression-Diagnosis-Oriented Chat",
@@ -235,7 +285,12 @@
     "status": "Published",
     "category": "dialogue",
     "title_url": "https://arxiv.org/abs/2205.11764",
-    "selected": true
+    "selected": true,
+    "keywords": [
+      "Conversational AI",
+      "Mental Health NLP",
+      "Dataset Synthesis"
+    ]
   },
   {
     "id": "mswild",
@@ -260,6 +315,11 @@
     "image": "/publication/mswild/featured_hu4597660097871034105.webp",
     "badge": "Interspeech 2022",
     "title_url": "https://www.isca-archive.org/interspeech_2022/liu22t_interspeech.pdf",
-    "selected": false
+    "selected": false,
+    "keywords": [
+      "Speech AI",
+      "Speaker Diarization",
+      "Multimodal Learning"
+    ]
   }
 ]

@@ -2,6 +2,7 @@
 layout: single
 ---
 {% assign paper = site.data.publications | where: 'id', page.paper_id | first %}
+{% include paper-keywords.html paper=paper %}
 <p class="paper-authors">{% include paper-authors.html paper=paper %}</p>
 <p class="paper-venue">{% if paper.venue == 'Preprint' %}Arxiv {{ paper.year }}{% else %}{{ paper.venue | remove: ' (Oral)' | escape }} ({{ paper.year }}){% endif %}{% if paper.venue contains '(Oral)' %} <strong class="oral-label">(Oral{% if paper.oral_rate %}, {{ paper.oral_rate | escape }}{% endif %})</strong>{% endif %}</p>
 {% if paper.equal_contribution %}<p class="publication-note">* Equal contribution.</p>{% endif %}

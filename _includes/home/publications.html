@@ -24,6 +24,7 @@
     <article data-area="{{ item.category }}" class="publication-entry area-{{ item.category }}" aria-label="{{ area.title | escape }}">
       <div class="paper-copy">
         <h4><a class="paper-title-link" href="{{ item.title_url | default: item.url | relative_url }}"><span>{{ item.title | escape }}</span><span class="paper-arrow" aria-hidden="true">↗</span></a></h4>
+        {% include paper-keywords.html paper=item %}
         <p class="paper-authors">{% include paper-authors.html paper=item %}</p>
         <div class="paper-meta">
         <p class="paper-venue"><span class="venue-label">{% if item.venue == 'Preprint' %}Arxiv {{ item.year }}{% else %}{{ item.venue | remove: ' (Oral)' | escape }}{% if item.status == 'Published' or item.status == 'Accepted' %} {{ item.year }}{% endif %}{% endif %}</span>{% if item.venue contains '(Oral)' %} <strong class="oral-label">(Oral{% if item.oral_rate %}, {{ item.oral_rate | escape }}{% endif %})</strong>{% endif %}</p>

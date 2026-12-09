@@ -1,0 +1,5 @@
+{% if include.paper.keywords.size > 0 %}
+<ul class="paper-keywords" aria-label="Research keywords">
+  {% for keyword in include.paper.keywords %}<li>{{ keyword | escape }}</li>{% endfor %}
+</ul>
+{% endif %}

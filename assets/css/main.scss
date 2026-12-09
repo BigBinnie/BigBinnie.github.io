@@ -203,6 +203,8 @@ th, td { border-bottom: 1px solid var(--line); padding: 6px; text-align: left; }
 .paper-title-link > span:first-child { min-width: 0; }
 .paper-arrow { margin-left: auto; flex: none; color: var(--accent); font-size: 14px; }
 .publications .paper-copy h4 { margin-bottom: 4px; line-height: 1.45; }
+.paper-keywords { display: flex; flex-wrap: wrap; gap: 3px 5px; list-style: none; padding: 0; margin: 0 0 5px; }
+.paper-keywords li { padding: 1px 6px; border-radius: 4px; background: #edf5f5; color: #32656c; font-size: 11px; line-height: 1.5; }
 .publications .paper-authors { margin-bottom: 2px; line-height: 1.5; }
 .paper-meta { gap: 4px 16px; align-items: baseline; justify-content: flex-start; line-height: 1.5; }
 .paper-meta .paper-venue { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px; font-style: normal; font-size: 15px; }
