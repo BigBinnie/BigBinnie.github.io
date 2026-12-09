@@ -1,0 +1,40 @@
+{% assign publication_items = site.data.publications %}
+{% if include.selected %}{% assign publication_items = publication_items | where: "selected", true %}{% endif %}
+{% unless include.selected %}
+<ul class="publication-legend" aria-label="Filter papers by research area">
+  <li class="all-areas" hidden><button type="button" class="area-filter" data-filter="all" aria-pressed="true">All work</button></li>
+  {% for category in site.data.publication_categories %}
+  <li class="area-{{ category.id }}" title="{{ category.title | escape }}">
+    <span class="filter-label"><span class="area-dot" aria-hidden="true"></span>{{ category.label | escape }}</span>
+    <button type="button" class="area-filter" data-filter="{{ category.id }}" aria-pressed="false" hidden><span class="area-dot" aria-hidden="true"></span>{{ category.label | escape }}</button>
+  </li>
+  {% endfor %}
+</ul>
+<p class="visually-hidden filter-announcement" role="status" aria-live="polite"></p>
+{% endunless %}
+<div class="publications">
+{% assign years = publication_items | group_by: "year" | sort: "name" | reverse %}
+{% for year in years %}
+<section class="publication-group" aria-labelledby="papers-{{ year.name }}">
+  <h3 id="papers-{{ year.name }}" class="publication-group-title"><span>{{ year.name }}</span></h3>
+  <ul class="publication-list">
+  {% for item in year.items %}
+  <li>
+    {% assign area = site.data.publication_categories | where: "id", item.category | first %}
+    <article data-area="{{ item.category }}" class="publication-entry area-{{ item.category }}" aria-label="{{ area.title | escape }}">
+      <div class="paper-copy">
+        <h4><a class="paper-title-link" href="{{ item.title_url | default: item.url | relative_url }}"><span>{{ item.title | escape }}</span><span class="paper-arrow" aria-hidden="true">↗</span></a></h4>
+        <p class="paper-authors">{% include paper-authors.html paper=item %}</p>
+        <div class="paper-meta">
+        <p class="paper-venue"><span class="venue-label">{{ item.venue | escape }}{% if item.status == 'Published' or item.status == 'Accepted' %} {{ item.year }}{% endif %}</span>{% if item.status == 'Under review' %}<span class="paper-status">Under review</span>{% elsif item.status == 'Accepted' or item.status == 'Published' %}<span class="paper-status accepted">Accepted</span>{% endif %}</p>
+        {% capture resource_links %}{% for link in item.links %}{% unless link.label == 'Paper' or link.label == 'PDF' %}<a href="{{ link.url }}">{% include resource-icon.html label=link.label %}{{ link.label | escape }}</a>{% endunless %}{% endfor %}{% endcapture %}
+        {% assign resource_links = resource_links | strip %}{% if resource_links != empty %}<p class="resource-links">{{ resource_links }}</p>{% endif %}
+        </div>
+      </div>
+    </article>
+  </li>
+  {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+</div>

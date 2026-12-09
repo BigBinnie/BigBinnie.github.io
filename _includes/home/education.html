@@ -1,0 +1,12 @@
+<dl class="timeline background-timeline">
+{% for item in site.data.education %}
+<div>
+  <dt><strong>{{ item.institution }}</strong></dt>
+  <dd>
+    <span class="entry-date">{{ item.date }}</span>
+    <span>{{ item.degree }}</span>
+    {% if item.detail %}<p>{{ item.detail }}</p>{% endif %}
+  </dd>
+</div>
+{% endfor %}
+</dl>

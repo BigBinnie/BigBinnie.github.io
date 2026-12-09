@@ -1,0 +1,20 @@
+<section class="chat-section" aria-labelledby="chat-title">
+  <a class="chat-invite" href="mailto:binwei.yao@wisc.edu">
+    <img src="{{ '/assets/images/chat-avatar.png' | relative_url }}" width="100" height="100" alt="Cute illustrated avatar of Binwei" loading="lazy">
+    <span><strong id="chat-title">Leave me a message <span aria-hidden="true">↗</span></strong><span>A question, an idea, or just a hello!</span></span>
+  </a>
+  <dialog id="binwei-chat" aria-labelledby="chat-dialog-title">
+    <div class="chat-heading">
+      <img src="{{ '/assets/images/chat-avatar.png' | relative_url }}" width="56" height="56" alt="">
+      <div><h2 id="chat-dialog-title">Say hello!</h2><p>I’d love to hear from you.</p></div>
+      <button class="chat-close" type="button" aria-label="Close message window">×</button>
+    </div>
+    <p class="chat-disclosure">Write a note below, then send it to me from your email app.</p>
+    <form class="chat-form message-form">
+      <label for="chat-input">Your message</label>
+      <textarea id="chat-input" rows="5" maxlength="1500" placeholder="Hi Binwei, …" required></textarea>
+      <button type="submit">Continue to email ↗</button>
+    </form>
+    <p class="chat-status" role="status"></p>
+  </dialog>
+</section>

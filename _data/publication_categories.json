@@ -1,0 +1,22 @@
+[
+  {
+    "id": "culture",
+    "title": "Cultural understanding and evaluation",
+    "label": "Culture & evaluation"
+  },
+  {
+    "id": "alignment",
+    "title": "Pluralistic alignment and diverse generation",
+    "label": "Preference alignment"
+  },
+  {
+    "id": "agents",
+    "title": "Multi-agent interaction and opinion dynamics",
+    "label": "Multi-agent systems"
+  },
+  {
+    "id": "dialogue",
+    "title": "Empathetic dialogue and inclusive speech technology",
+    "label": "Dialogue & speech"
+  }
+]

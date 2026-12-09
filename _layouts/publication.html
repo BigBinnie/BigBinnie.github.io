@@ -1,0 +1,10 @@
+---
+layout: single
+---
+{% assign paper = site.data.publications | where: 'id', page.paper_id | first %}
+<p class="paper-authors">{% include paper-authors.html paper=paper %}</p>
+<p class="paper-venue">{{ paper.venue | escape }} ({{ paper.year }}) · {{ paper.status }}</p>
+{% if paper.equal_contribution %}<p class="publication-note">* Equal contribution.</p>{% endif %}
+<p class="resource-links">{% for link in paper.links %}<a href="{{ link.url }}">{% include resource-icon.html label=link.label %}{{ link.label | escape }}</a>{% endfor %}</p>
+{{ content }}
+<p class="back-link"><a href="{{ '/publication/' | relative_url }}">All publications →</a></p>

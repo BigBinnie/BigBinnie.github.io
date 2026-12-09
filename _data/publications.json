@@ -1,0 +1,260 @@
+[
+  {
+    "id": "debate",
+    "title": "DEBATE: A Large-Scale Benchmark for Evaluating Opinion Dynamics in Role-Playing LLM Agents",
+    "authors": "Yun-Shiuan Chuang, Ruixuan Tu, Chengtao Dai, You Li, Smit Vasani, Binwei Yao, Michael Henry Tessler, Sijia Yang, Dhavan Shah, Robert Hawkins, Junjie Hu, Timothy T. Rogers",
+    "year": 2026,
+    "category": "agents",
+    "venue": "NeurIPS, Evaluations and Datasets Track",
+    "status": "Accepted",
+    "url": "/publication/debate/",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2510.25110"
+      }
+    ],
+    "equal_contribution": false,
+    "title_url": "https://arxiv.org/abs/2510.25110",
+    "selected": false
+  },
+  {
+    "id": "multilingual-alignment-paradox",
+    "title": "The Multilingual Alignment Paradox: Preference Conflict Hurts Alignment but Prevents Language Collapse",
+    "authors": "Binwei Yao*, Zhengguang Zhou*, Rheeya Uppaal, Junjie Hu",
+    "year": 2026,
+    "category": "alignment",
+    "venue": "Preprint",
+    "status": "Under review",
+    "url": "/publication/multilingual-alignment-paradox/",
+    "links": [],
+    "equal_contribution": true,
+    "title_url": "/publication/multilingual-alignment-paradox/",
+    "selected": true
+  },
+  {
+    "id": "visionvaluebench",
+    "title": "Whose Values Are Generated? Measuring Visual Value Leakage in Multilingual Text-to-Image Generation",
+    "authors": "Zucan Lyu*, Binwei Yao*, Rheeya Uppaal, Jing Yao, Xiaoyuan Yi, Junjie Hu",
+    "year": 2026,
+    "category": "culture",
+    "venue": "Preprint",
+    "status": "Under review",
+    "url": "/publication/visionvaluebench/",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2611.05578"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/zucanlv/VisionValueBench"
+      },
+      {
+        "label": "Project page",
+        "url": "https://zucanlv.github.io/VisionValueBench"
+      }
+    ],
+    "equal_contribution": true,
+    "title_url": "https://arxiv.org/abs/2611.05578",
+    "selected": true
+  },
+  {
+    "id": "one-model-many-modes",
+    "title": "One Model, Many Modes: Evolving System Prompt Ensembles for Creative Generation",
+    "authors": "Daiwei Chen*, Anda He*, Binwei Yao*, Junjie Hu, Ramya Korlakai Vinayak",
+    "year": 2026,
+    "category": "alignment",
+    "venue": "Preprint",
+    "status": "Under review",
+    "url": "/publication/one-model-many-modes/",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2611.34760"
+      }
+    ],
+    "equal_contribution": true,
+    "title_url": "https://arxiv.org/abs/2611.34760",
+    "selected": true
+  },
+  {
+    "id": "sita",
+    "title": "SITA: Learning Speaker-Invariant and Tone-Aware Speech Representations for Low-Resource Tonal Languages",
+    "authors": "Tianyi Xu, Xuan Ouyang, Binwei Yao, Shoua Xiong, Sara Misurelli, Maichou Lor, Junjie Hu",
+    "year": 2026,
+    "category": "dialogue",
+    "venue": "Preprint",
+    "status": "Under review",
+    "url": "/publication/sita/",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2601.09050"
+      }
+    ],
+    "equal_contribution": false,
+    "title_url": "https://arxiv.org/abs/2601.09050",
+    "selected": false
+  },
+  {
+    "title": "Peacemaker or Troublemaker: How Sycophancy Shapes Multi-Agent Debate",
+    "url": "/publication/syco-mad/",
+    "year": 2025,
+    "authors": "Binwei Yao, Chao Shang, Wanyu Du, Jianfeng He, Ruixue Lian, Yi Zhang, Hang Su, Sandesh Swamy, Yanjun Qi",
+    "venue": "Preprint",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://www.arxiv.org/pdf/2509.23055"
+      }
+    ],
+    "image": "/publication/syco-mad/featured_hu709230177633877420.webp",
+    "badge": "Preprint",
+    "id": "syco-mad",
+    "status": "Under review",
+    "category": "agents",
+    "title_url": "https://arxiv.org/abs/2509.23055",
+    "selected": true
+  },
+  {
+    "title": "No Preference Left Behind: Group Distributional Preference Optimization",
+    "url": "/publication/gdpo/",
+    "year": 2025,
+    "authors": "Binwei Yao, Zefan Cai, Yun-Shiuan Chuang, Shanglin Yang, Ming Jiang, Diyi Yang, Junjie Hu",
+    "venue": "ICLR",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://openreview.net/pdf?id=bgpNJBD6Va"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/BigBinnie/GDPO"
+      }
+    ],
+    "image": "/publication/gdpo/featured_hu6399846623362599184.webp",
+    "badge": "ICLR 2025",
+    "id": "gdpo",
+    "status": "Published",
+    "category": "alignment",
+    "title_url": "https://arxiv.org/abs/2412.20299",
+    "selected": true
+  },
+  {
+    "title": "Towards Reliable and Empathetic Depression-Diagnosis-Oriented Chats",
+    "url": "/publication/d4-2/",
+    "year": 2025,
+    "authors": "Kunyao Lan, Tianyi Sun, Cong Ming, Binwei Yao, Yanli Ding, Yiming Yan, Yan Li, Chao Luo, Lu Chen, Jianhua Chen, Mengyue Wu",
+    "venue": "Science China Technological Sciences",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://link.springer.com/article/10.1007/s11431-025-3036-5"
+      }
+    ],
+    "image": "/publication/d4-2/featured_hu4280461070189461043.webp",
+    "badge": "SCTS 2025",
+    "id": "d4-2",
+    "status": "Published",
+    "category": "dialogue",
+    "title_url": "https://arxiv.org/abs/2404.05012",
+    "selected": false
+  },
+  {
+    "id": "intercultural-empathy",
+    "title": "AI as a Deliberative Partner Fosters Intercultural Empathy for Americans but Fails for Latin American Participants",
+    "authors": "Isabel Villanueva, Tara Bobinac, Binwei Yao, Junjie Hu, Kaiping Chen",
+    "year": 2025,
+    "category": "culture",
+    "venue": "Preprint",
+    "status": "Under review",
+    "url": "/publication/intercultural-empathy/",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2504.13887"
+      }
+    ],
+    "equal_contribution": false,
+    "title_url": "https://arxiv.org/abs/2504.13887",
+    "selected": false
+  },
+  {
+    "title": "Benchmarking Machine Translation with Cultural Awareness",
+    "url": "/publication/cmt/",
+    "year": 2024,
+    "authors": "Binwei Yao, Ming Jiang, Tara Bobinac, Diyi Yang, Junjie Hu",
+    "venue": "Findings of EMNLP",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://aclanthology.org/2024.findings-emnlp.765.pdf"
+      },
+      {
+        "label": "Dataset",
+        "url": "https://github.com/BigBinnie/Benchmarking-LLM-based-Machine-Translation-on-Cultural-Awareness"
+      }
+    ],
+    "image": "/publication/cmt/featured_hu10763170719344190687.webp",
+    "badge": "EMNLP 2024",
+    "id": "cmt",
+    "status": "Published",
+    "category": "culture",
+    "title_url": "https://arxiv.org/abs/2305.14328",
+    "selected": true
+  },
+  {
+    "title": "D4: a Chinese Dialogue Dataset for Depression-Diagnosis-Oriented Chat",
+    "url": "/publication/d4/",
+    "year": 2022,
+    "authors": "Binwei Yao, Chao Shi, Likai Zou, Lingfeng Dai, Mengyue Wu, Lu Chen, Zhen Wang, Kai Yu",
+    "venue": "EMNLP (Oral)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://aclanthology.org/2022.emnlp-main.156.pdf"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/BigBinnie/D4_baseline"
+      },
+      {
+        "label": "Dataset",
+        "url": "https://x-lance.github.io/D4/"
+      }
+    ],
+    "image": "/publication/d4/featured_hu3699455899781264067.webp",
+    "badge": "EMNLP 2022 (Oral)",
+    "id": "d4",
+    "status": "Published",
+    "category": "dialogue",
+    "title_url": "https://arxiv.org/abs/2205.11764",
+    "selected": true
+  },
+  {
+    "id": "mswild",
+    "title": "MSDWild: Multi-modal Speaker Diarization Dataset in the Wild",
+    "authors": "Tao Liu*, Shuai Fan*, Xu Xiang, Hongbo Song, Shaoxiong Lin, Jiaqi Sun, Tianyuan Han, Siyuan Chen, Binwei Yao, Sen Liu, Yifei Wu, Yanmin Qian, Kai Yu",
+    "year": 2022,
+    "category": "dialogue",
+    "venue": "Interspeech",
+    "status": "Published",
+    "url": "/publication/mswild/",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://www.isca-archive.org/interspeech_2022/liu22t_interspeech.pdf"
+      },
+      {
+        "label": "Website",
+        "url": "https://x-lance.github.io/MSDWILD/"
+      }
+    ],
+    "equal_contribution": true,
+    "image": "/publication/mswild/featured_hu4597660097871034105.webp",
+    "badge": "Interspeech 2022",
+    "title_url": "https://www.isca-archive.org/interspeech_2022/liu22t_interspeech.pdf",
+    "selected": false
+  }
+]

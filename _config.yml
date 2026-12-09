@@ -1,0 +1,55 @@
+title: Binwei Yao
+url: "https://bigbinnie.github.io"
+baseurl: ""
+description: "Binwei Yao — culturally aware AI, pluralistic alignment, and personalization for underrepresented users at UW–Madison."
+markdown: kramdown
+permalink: pretty
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - scripts
+  - admin
+  - .bundle
+  - .github
+
+locale: en-US
+name: Binwei Yao
+repository: BigBinnie/BigBinnie.github.io
+atom_feed:
+  hide: true
+search: false
+breadcrumbs: false
+analytics:
+  provider: google-gtag
+  google:
+    tracking_id: G-EMXXCFEZ4M
+    anonymize_ip: false
+author:
+  name: Binwei Yao
+  avatar: /author/binwei-yao/avatar_hu404480259696205257.jpg
+  bio: "Ph.D. student in Computer Sciences"
+  location: "Madison, Wisconsin"
+  links:
+    - label: "UW–Madison"
+      icon: "fas fa-university"
+      url: "https://www.wisc.edu/"
+    - label: "Email"
+      icon: "fas fa-envelope"
+      url: "mailto:binwei.yao@wisc.edu"
+    - label: "Google Scholar"
+      icon: "fas fa-graduation-cap"
+      url: "https://scholar.google.com/citations?user=zheNRCQAAAAJ"
+    - label: "GitHub"
+      icon: "fab fa-github"
+      url: "https://github.com/BigBinnie"
+    - label: "LinkedIn"
+      icon: "fab fa-linkedin"
+      url: "https://www.linkedin.com/in/binwei-yao-92b51023a"
+    - label: "Twitter"
+      icon: "fab fa-x-twitter"
+      url: "https://x.com/Binnie8545"
+    - label: "Resume"
+      icon: "fas fa-file-pdf"
+      url: "/uploads/resume.pdf"

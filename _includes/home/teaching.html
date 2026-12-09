@@ -1,0 +1,3 @@
+<ul class="teaching-list">
+{% for item in site.data.teaching %}<li><strong>{{ item.term }}</strong> — Teaching Assistant, {{ item.title | escape }}</li>{% endfor %}
+</ul>
