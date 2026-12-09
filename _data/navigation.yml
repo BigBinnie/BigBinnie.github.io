@@ -4,6 +4,6 @@ main:
   - title: "News"
     url: /#news
   - title: "Publications"
-    url: /publication/
+    url: /#papers
   - title: "CV"
     url: /uploads/resume.pdf
