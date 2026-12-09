@@ -51,7 +51,7 @@
         "url": "https://github.com/zucanlv/VisionValueBench"
       },
       {
-        "label": "Project page",
+        "label": "Page",
         "url": "https://zucanlv.github.io/VisionValueBench"
       }
     ],
@@ -107,6 +107,10 @@
       {
         "label": "PDF",
         "url": "https://www.arxiv.org/pdf/2509.23055"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/BigBinnie/Multi-Agent-Sycophancy"
       }
     ],
     "image": "/publication/syco-mad/featured_hu709230177633877420.webp",
@@ -210,6 +214,7 @@
     "year": 2022,
     "authors": "Binwei Yao, Chao Shi, Likai Zou, Lingfeng Dai, Mengyue Wu, Lu Chen, Zhen Wang, Kai Yu",
     "venue": "EMNLP (Oral)",
+    "oral_rate": "4.2%",
     "links": [
       {
         "label": "PDF",

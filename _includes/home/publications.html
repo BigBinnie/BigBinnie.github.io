@@ -26,7 +26,7 @@
         <h4><a class="paper-title-link" href="{{ item.title_url | default: item.url | relative_url }}"><span>{{ item.title | escape }}</span><span class="paper-arrow" aria-hidden="true">↗</span></a></h4>
         <p class="paper-authors">{% include paper-authors.html paper=item %}</p>
         <div class="paper-meta">
-        <p class="paper-venue"><span class="venue-label">{{ item.venue | escape }}{% if item.status == 'Published' or item.status == 'Accepted' %} {{ item.year }}{% endif %}</span>{% if item.status == 'Under review' %}<span class="paper-status">Under review</span>{% elsif item.status == 'Accepted' or item.status == 'Published' %}<span class="paper-status accepted">Accepted</span>{% endif %}</p>
+        <p class="paper-venue"><span class="venue-label">{% if item.venue == 'Preprint' %}Arxiv {{ item.year }}{% else %}{{ item.venue | remove: ' (Oral)' | escape }}{% if item.status == 'Published' or item.status == 'Accepted' %} {{ item.year }}{% endif %}{% endif %}</span>{% if item.venue contains '(Oral)' %} <strong class="oral-label">(Oral{% if item.oral_rate %}, {{ item.oral_rate | escape }}{% endif %})</strong>{% endif %}</p>
         {% capture resource_links %}{% for link in item.links %}{% unless link.label == 'Paper' or link.label == 'PDF' %}<a href="{{ link.url }}">{% include resource-icon.html label=link.label %}{{ link.label | escape }}</a>{% endunless %}{% endfor %}{% endcapture %}
         {% assign resource_links = resource_links | strip %}{% if resource_links != empty %}<p class="resource-links">{{ resource_links }}</p>{% endif %}
         </div>

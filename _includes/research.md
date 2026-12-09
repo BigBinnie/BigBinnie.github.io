@@ -14,5 +14,3 @@
       <p class="research-papers"><a href="https://aclanthology.org/2022.emnlp-main.156/">D4 (2022)</a> <span aria-hidden="true">·</span> <a href="https://link.springer.com/article/10.1007/s11431-025-3036-5">Empathetic Chats (2025)</a> <span aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2509.23055">Sycophancy (2025)</a> <span aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2510.25110">DEBATE (2026)</a></p>
   </li>
 </ul>
-
-I’m honored to receive the **[2026 Microsoft Research PhD Fellowship](https://www.microsoft.com/en-us/research/academic-program/microsoft-research-fellowship/fellows/)** for “Grounding AI in global majority languages, cultures, and contexts.”
