@@ -58,7 +58,7 @@ Verified bibliographic records include:
 
 ## Interactions
 
-`assets/js/interactions.js` progressively enhances research-area filters, per-year counts, and active-section navigation. All papers remain readable without JavaScript. News shows the latest six entries (through the April 2026 Microsoft Research fellowship); a native “Earlier news” disclosure keeps the archive accessible with or without JavaScript. Publication rows use fine separators and small category markers. Typography retains 20px black body text, with a single teal accent for links and controls. Decorative entrance animations and the scroll progress bar have been removed; portrait and message-avatar hover effects respect reduced-motion preferences. The header remains visible, with anchor offsets adjusted to its height.
+`assets/js/interactions.js` progressively enhances research-area filters, per-year counts, and active-section navigation. All papers remain readable without JavaScript. News shows the latest six entries (through the April 2026 Microsoft Research fellowship); a native “Earlier news” disclosure keeps the archive accessible with or without JavaScript. Publication rows use fine separators and small category markers. Typography retains 18px black body text, with a single teal accent for links and controls. Decorative entrance animations and the scroll progress bar have been removed; portrait and message-avatar hover effects respect reduced-motion preferences. The header remains visible, with anchor offsets adjusted to its height.
 
 ### Personal message entry
 
