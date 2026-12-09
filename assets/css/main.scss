@@ -106,6 +106,7 @@ th, td { border-bottom: 1px solid var(--line); padding: 6px; text-align: left; }
   .news-list li { grid-template-columns: 1fr; gap: 2px; }
 }
 
+.internship-note { margin: 24px 0 0; color: var(--accent); font-weight: 500; }
 .research-statement { margin-top: 35px; padding: 0; background: transparent; }
 .research-statement h2 { margin: 0 0 18px; font-size: 21px; }
 .research-statement p { margin: 0; }
