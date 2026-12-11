@@ -31,11 +31,12 @@ main.home { padding-top: 29px; }
 .home > section + section, .home > .background-columns, .home > .background-columns + section { margin-top: 42px; }
 .intro h1 { font-size: 32px; font-weight: 350; letter-spacing: -.035em; margin-bottom: 19px; }
 .intro h1 strong { font-weight: 650; }
-.biography { display: flow-root; }
+.biography { display: grid; grid-template-columns: 176px minmax(0, 1fr); align-items: start; gap: 20px; }
 .biography-text { min-width: 0; text-align: justify; }
 .biography-text a { font-weight: 600; }
 .portrait { display: block; margin: 0; width: 176px; height: 176px; object-fit: cover; border-radius: 6px; }
 .biography p:last-child { margin-bottom: 0; }
+.internship-note { margin: 13px 0 0; line-height: 1.55; }
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 13px; margin-bottom: 19px; }
 .section-heading h2 { margin: 0; }
 .section-heading > a { font-size: 14px; white-space: nowrap; color: var(--muted); }
@@ -109,7 +110,8 @@ th, td { border-bottom: 1px solid var(--line); padding: 6px; text-align: left; }
   .news-list li { grid-template-columns: 1fr; gap: 2px; }
 }
 
-.research-statement { margin-top: 28px; padding: 0; background: transparent; line-height: 1.55; }
+.biography-text, .research-statement { line-height: 1.55; }
+.research-statement { margin-top: 28px; padding: 0; background: transparent; }
 .research-statement h2 { margin: 0 0 12px; font-size: 21px; }
 .research-statement p { margin: 0; }
 .research-directions { margin: 14px 0; padding-left: 18px; }
@@ -228,10 +230,8 @@ th, td { border-bottom: 1px solid var(--line); padding: 6px; text-align: left; }
 /* Subtle motion for the introduction, with a static reduced-motion mode. */
 .portrait-frame {
   position: relative;
-  float: left;
   width: 176px;
-  min-height: 168px;
-  margin: 0 20px 0 0;
+  margin: 0;
   isolation: isolate;
   transition: transform 220ms ease;
 }
@@ -241,7 +241,8 @@ th, td { border-bottom: 1px solid var(--line); padding: 6px; text-align: left; }
   .portrait-frame:hover { transform: translateY(-3px); }
 }
 @media (max-width: 600px) {
-  .portrait-frame { float: none; width: 168px; margin: 0 0 10px; }
+  .biography { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .portrait-frame { width: 168px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .portrait-frame, .biography-text a, .research-statement { transition: none; }

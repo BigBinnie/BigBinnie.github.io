@@ -1,3 +1,1 @@
 Hi, I am a Ph.D. candidate in the Computer Sciences Department at the University of Wisconsin–Madison, fortunate to be advised by [Prof. Junjie Hu](https://junjiehu.github.io/). I am honored to be supported by the **[2026 Microsoft Research PhD Fellowship](https://www.microsoft.com/en-us/research/academic-program/microsoft-research-fellowship/fellows/)** for “*Grounding AI in global majority languages, cultures, and contexts.*” I work closely with [Prof. Diyi Yang](https://cs.stanford.edu/~diyiy/) and was a visiting student researcher at Stanford University’s [SALT Lab](https://cs.stanford.edu/~diyiy/group.html) during summer 2026 and my gap year before starting my PhD.
-
-🔍 **I'm seeking research internship opportunities for 2027.**
