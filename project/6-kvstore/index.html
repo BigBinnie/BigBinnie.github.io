@@ -1,0 +1,17 @@
+---
+layout: "single"
+title: "KV Store"
+permalink: "/project/6-kvstore/"
+description: "A key-­value storage system basd on log-­structured merge-­tree and skiplist cache"
+excerpt: "A key-­value storage system basd on log-­structured merge-­tree and skiplist cache"
+---
+<p class="resource-links"><a class="btn btn--small btn--primary" href="https://github.com/BigBinnie/LSM-KV-Storage-System">Code</a></p>
+<figure>
+<div>
+<img alt="" loading="lazy" src="/project/6-kvstore/featured_hu17783464042192880500.webp"/>
+<span>Storage Pattern of the System</span>
+</div>
+</figure>
+
+<p>The KV storage system is based on a log-­structured merge-­tree in the disk and skiplist cache in memory. The MemTable in memory caches small-scale data in memory for quick read-write operations, and the SSTable have a level structure which stores data by a log-structured merge-tree.</p>
+<p>By optimizing the way of adding, deleting, checking, and modifying using algorithms like MergeSort, I constructed a quick KV Store system.</p>

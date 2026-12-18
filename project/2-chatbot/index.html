@@ -1,0 +1,18 @@
+---
+layout: "single"
+title: "Hierarchical Chatbot"
+permalink: "/project/2-chatbot/"
+description: "A chatbot implemented by a hierarchical framework"
+excerpt: "A chatbot implemented by a hierarchical framework"
+---
+<p class="resource-links"><a class="btn btn--small btn--primary" href="https://github.com/BigBinnie/Chatbot">Code</a></p>
+<figure>
+<div>
+<img alt="" loading="lazy" src="/project/2-chatbot/featured_hu7305982202686233919.webp"/>
+<span>Framework of the chatbot</span>
+</div>
+</figure>
+
+<p>The chatbot has a hierarchical framework comprising the utterance encoder, the context encoder, and the decoder. RNN, as the utterance encoder, encodes the words in an utterance. The transformer encoder, as the context encoder, encodes the utterance encoder’s output, and the RNN decoder takes the attention calculation result of the context encoder as the input.</p>
+<p>The strength of such a model is that the utterance encoder makes it possible for us to input a more extended context of the dialogue for restriction by the Transformer’s input size. Considering the Transformer we used isn’t pretrained in advance, the model performance is limited.</p>
+<p>The model implemented by us is 0.03 higher than the baseline on F1_BLEU.</p>

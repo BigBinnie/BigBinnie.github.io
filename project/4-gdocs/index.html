@@ -1,0 +1,17 @@
+---
+layout: "single"
+title: "Naive Gdocs"
+permalink: "/project/4-gdocs/"
+description: "A shared document collaboration platform based on the distributed file system"
+excerpt: "A shared document collaboration platform based on the distributed file system"
+---
+<p class="resource-links"><a class="btn btn--small btn--primary" href="https://github.com/BigBinnie/gDocs_with_gfs">Code</a></p>
+<figure>
+<div>
+<img alt="" loading="lazy" src="/project/4-gdocs/featured_hu1718324710631241833.webp"/>
+<span>Framework of the Platform</span>
+</div>
+</figure>
+
+<p>Naive Gdocs is a shared document platform supporting collaborative editing like <a href="https://www.google.com/docs">Google Docs</a>, based on a distributed system. This project includes the frontend by React, backend by Springboot, distributed file system by <a href="https://zookeeper.apache.org/">Zookeeper</a>, Redis lock server, and MongoDB database.</p>
+<p>For the front end, WebSocket is used to synchronize editing status. For the backend, Redis, as memory storage, is used as a lock server to assure correct execution of operations. The distributed file system comprises Master, ChunkServer, Client node, and Zookeeper cluster. The Master is mainly responsible for maintaining the metadata of the file system, the ChunkServer is accountable for the storage of file data in the file system, the Client is responsible for providing the file system interface to the upper-layer application, and the Zookeeper is responsible for coordinating each member in the system which maintains the read-write locks.</p>

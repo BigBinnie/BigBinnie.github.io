@@ -1,0 +1,21 @@
+---
+layout: null
+permalink: /index.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Publications | {{ site.title | xml_escape }}</title>
+  <link>{{ '/publication/' | absolute_url }}</link>
+  <description>Publications and preprints by {{ site.title | xml_escape }}</description>
+  <atom:link href="{{ '/index.xml' | absolute_url }}" rel="self" type="application/rss+xml" />
+  {% for paper in site.data.publications %}
+  <item>
+    <title>{{ paper.title | xml_escape }}</title>
+    <link>{{ paper.url | absolute_url }}</link>
+    <guid>{{ paper.url | absolute_url }}</guid>
+    <description>{{ paper.authors | xml_escape }}. {{ paper.venue | xml_escape }} ({{ paper.year }}). {{ paper.status | xml_escape }}.</description>
+  </item>
+  {% endfor %}
+</channel>
+</rss>

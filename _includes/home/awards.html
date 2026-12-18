@@ -1,0 +1,5 @@
+<dl class="timeline background-timeline awards-list">
+{% for item in site.data.awards %}
+<div><dt>{{ item.year }}</dt><dd><strong>{{ item.title }}</strong><p>{{ item.detail }}</p></dd></div>
+{% endfor %}
+</dl>

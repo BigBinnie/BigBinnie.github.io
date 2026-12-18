@@ -1,0 +1,18 @@
+<ul class="news-list">
+  {% for item in site.data.news limit:6 %}
+  <li>
+    <span class="news-date">{{ item.date_label | escape }}</span>
+    <div class="news-text">{{ item.text | markdownify }}</div>
+  </li>
+  {% endfor %}
+</ul>
+{% if site.data.news.size > 6 %}
+<details class="earlier-news">
+  <summary>Earlier news <span class="news-archive-count">({{ site.data.news.size | minus: 6 }})</span></summary>
+  <ul class="news-list">
+    {% for item in site.data.news offset:6 %}
+    <li><span class="news-date">{{ item.date_label | escape }}</span><div class="news-text">{{ item.text | markdownify }}</div></li>
+    {% endfor %}
+  </ul>
+</details>
+{% endif %}

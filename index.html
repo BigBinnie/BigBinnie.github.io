@@ -1,0 +1,51 @@
+---
+title: "Binwei Yao"
+permalink: "/"
+layout: "single"
+---
+<section class="intro" aria-labelledby="intro-title">
+  <h1 id="intro-title"><strong>Binwei</strong> Yao</h1>
+  <div class="biography">
+    <div class="portrait-frame">
+      <img class="portrait" src="{{ '/assets/images/avatar-web.jpg' | relative_url }}" width="176" height="176" fetchpriority="high" decoding="async" alt="Binwei Yao">
+    </div>
+    <div class="biography-text">
+      {% capture about %}{% include about.md %}{% endcapture %}
+      {{ about | markdownify }}
+    </div>
+  </div>
+  <p class="internship-note">🔍 <strong>I'm seeking research internship opportunities for 2027.</strong></p>
+  <section class="research-statement" aria-labelledby="research-statement-title">
+    <h2 id="research-statement-title">Research Statement</h2>
+    {% capture research %}{% include research.md %}{% endcapture %}
+    {{ research | markdownify }}
+  </section>
+</section>
+{% assign background_rows = site.data.education.size %}
+{% if site.data.experience.size > background_rows %}{% assign background_rows = site.data.experience.size %}{% endif %}
+<div class="background-columns" style="--background-entry-count: {{ background_rows }};">
+  <section aria-labelledby="education">
+    <h2 id="education">Education</h2>
+    {% include home/education.html %}
+  </section>
+  <section aria-labelledby="experience">
+    <h2 id="experience">Experience</h2>
+    {% include home/experience.html %}
+  </section>
+</div>
+<section aria-labelledby="news">
+  <h2 id="news">News</h2>
+  {% include home/news.html %}
+</section>
+<section aria-labelledby="papers">
+  <div class="section-heading">
+    <h2 id="papers">Selected Publications</h2>
+    <a class="all-publications-link" href="{{ '/publication/' | relative_url }}">All publications ↗</a>
+  </div>
+  {% include home/publications.html selected=true %}
+</section>
+<section aria-labelledby="teaching">
+  <h2 id="teaching">Teaching</h2>
+  {% include home/teaching.html %}
+</section>
+{% include home/chat.html %}

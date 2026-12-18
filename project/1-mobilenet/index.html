@@ -1,0 +1,18 @@
+---
+layout: "single"
+title: "MobileNet"
+permalink: "/project/1-mobilenet/"
+description: "MobileNetV2 inference optimization implemented by Cuda"
+excerpt: "MobileNetV2 inference optimization implemented by Cuda"
+---
+<p class="resource-links"><a class="btn btn--small btn--primary" href="https://github.com/BigBinnie/Mobilenet">Code</a></p>
+<figure>
+<div>
+<img alt="" loading="lazy" src="/project/1-mobilenet/featured_hu11861560625607272223.webp"/>
+<span>Convolution Method of MobileNet</span>
+</div>
+</figure>
+
+<p><a href="https://arxiv.org/pdf/1801.04381.pdf">MobileNet</a> is a class of efficient light weight deep networks for mobile and embedded vision applications, which have fewer parameters and a relatively lower amount of calculation. Mobilenets use depthwise separable convolutions, which could be divided into depthwise and pointwise convolutions.</p>
+<p>Since most of the model’s operations are convolutions, our project focuses on optimizing the related operations of convolutions. Our optimizing method includes: improving the parallelism by assigning the calculation task of each pixel to a thread, avoiding unnecessary memory data handling, and putting operations such as memory application in the model initialization stage as much as possible.</p>
+<p>With above optimizations, we went from 2s per inference initially to only 7.7ms per inference.</p>
