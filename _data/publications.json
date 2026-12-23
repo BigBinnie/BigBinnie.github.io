@@ -18,9 +18,8 @@
     "title_url": "https://arxiv.org/abs/2510.25110",
     "selected": false,
     "keywords": [
-      "AI Agents",
-      "Agent Evaluation",
-      "Multi-Agent Simulation"
+      "Multi-Agent Debate",
+      "User Simulation"
     ]
   },
   {
@@ -32,14 +31,20 @@
     "venue": "Preprint",
     "status": "Under review",
     "url": "/publication/multilingual-alignment-paradox/",
-    "links": [],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2612.36379"
+      }
+    ],
     "equal_contribution": true,
-    "title_url": "/publication/multilingual-alignment-paradox/",
+    "title_url": "https://arxiv.org/abs/2612.36379",
     "selected": true,
     "keywords": [
-      "Multilingual LLMs",
-      "LLM Alignment",
-      "Language Robustness"
+      "Preference Alignment",
+      "User Simulation",
+      "Multilinguality",
+      "Language Collapse"
     ]
   },
   {
@@ -69,9 +74,9 @@
     "title_url": "https://arxiv.org/abs/2611.05578",
     "selected": true,
     "keywords": [
-      "Image Generation",
-      "Multimodal Evaluation",
-      "Responsible AI"
+      "Text-to-Image Generation",
+      "Multilinguality",
+      "Value Alignment"
     ]
   },
   {
@@ -93,9 +98,9 @@
     "title_url": "https://arxiv.org/abs/2611.34760",
     "selected": true,
     "keywords": [
-      "Inference-Time Optimization",
-      "Prompt Optimization",
-      "Generative Diversity"
+      "Automatic Prompt Optimization",
+      "Prompt Ensembles",
+      "LLM Creativity"
     ]
   },
   {
@@ -117,9 +122,8 @@
     "title_url": "https://arxiv.org/abs/2601.09050",
     "selected": false,
     "keywords": [
-      "Multilingual Speech",
-      "Representation Learning",
-      "Low-Resource Adaptation"
+      "Speech Representation Learning",
+      "Low-Resource Language"
     ]
   },
   {
@@ -146,9 +150,9 @@
     "title_url": "https://arxiv.org/abs/2509.23055",
     "selected": true,
     "keywords": [
-      "Multi-Agent Systems",
-      "Agent Reliability",
-      "LLM Evaluation"
+      "Multi-Agent Debate",
+      "Interagent Communication",
+      "Sycophancy"
     ]
   },
   {
@@ -175,9 +179,9 @@
     "title_url": "https://arxiv.org/abs/2412.20299",
     "selected": true,
     "keywords": [
-      "LLM Alignment",
-      "Preference Optimization",
-      "Diverse User Preferences"
+      "Preference Alignment",
+      "User Simulation",
+      "Distributional Alignment"
     ]
   },
   {
@@ -200,9 +204,9 @@
     "title_url": "https://arxiv.org/abs/2404.05012",
     "selected": false,
     "keywords": [
-      "Conversational AI",
       "Task-Oriented Dialogue",
-      "Empathetic AI"
+      "Multi-Turn Dialogue",
+      "User Simulation"
     ]
   },
   {
@@ -225,8 +229,7 @@
     "selected": false,
     "keywords": [
       "Human–AI Interaction",
-      "User Studies",
-      "Responsible AI"
+      "Deliberation"
     ]
   },
   {
@@ -254,8 +257,8 @@
     "selected": true,
     "keywords": [
       "Machine Translation",
-      "Multilingual Evaluation",
-      "Cultural Adaptation"
+      "Cultural Awareness",
+      "Multilinguality"
     ]
   },
   {
@@ -287,9 +290,9 @@
     "title_url": "https://arxiv.org/abs/2205.11764",
     "selected": true,
     "keywords": [
-      "Conversational AI",
-      "Mental Health NLP",
-      "Dataset Synthesis"
+      "Task-Oriented Dialogue",
+      "Multi-Turn Dialogue",
+      "User Simulation"
     ]
   },
   {
@@ -317,9 +320,8 @@
     "title_url": "https://www.isca-archive.org/interspeech_2022/liu22t_interspeech.pdf",
     "selected": false,
     "keywords": [
-      "Speech AI",
       "Speaker Diarization",
-      "Multimodal Learning"
+      "Multi-Modality"
     ]
   }
 ]
